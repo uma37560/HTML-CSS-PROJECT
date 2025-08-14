@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Card - Dark Mode</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            transition: background 0.3s;
+        }
+        .card {
+            background: white;
+            padding: 20px;
+            width: 300px;
+            text-align: center;
+            border-radius: 15px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            transition: background 0.3s, color 0.3s;
+        }
+        .card img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            margin-top: 10px;
+        }
+        .card h2 {
+            margin: 15px 0 5px;
+        }
+        .card p {
+            color: #555;
+        }
+        .social-links a {
+            margin: 0 8px;
+            text-decoration: none;
+            color: #0077b5;
+            font-weight: bold;
+        }
+        .social-links a:hover {
+            text-decoration: underline;
+        }
+        .toggle-btn {
+            margin-top: 15px;
+            padding: 8px 15px;
+            border: none;
+            border-radius: 20px;
+            background-color: #0077b5;
+            color: white;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+        .toggle-btn:hover {
+            background-color: #005f87;
+        }
+
+        /* Dark mode styles */
+        body.dark {
+            background-color: #222;
+        }
+        body.dark .card {
+            background-color: #333;
+            color: white;
+        }
+        body.dark .card p {
+            color: #ccc;
+        }
+        body.dark .social-links a {
+            color: #1da1f2;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <img src="C:\Users\User\Downloads\crop.jpg" alt="Profile Photo">
+        <h2>Uma Sree</h2>
+        <p>B.Tech IT Student | Web Developer</p>
+        <div class="social-links">
+            <a href="#">LinkedIn</a>
+            <a href="#">GitHub</a>
+            <a href="#">Portfolio</a>
+        </div>
+        <button class="toggle-btn" onclick="toggleTheme()">Toggle Dark Mode</button>
+    </div>
+
+    <script>
+        function toggleTheme() {
+            document.body.classList.toggle("dark");
+        }
+    </script>
+</body>
+</html>
